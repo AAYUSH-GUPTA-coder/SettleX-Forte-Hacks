@@ -157,10 +157,6 @@ Twitter: https://twitter.com/SettleX_build
 
 Linkedin: https://www.linkedin.com/company/settlex
 
-Demo Video: https://youtu.be/D9KFmyzSH1A
-
-Team Intro Video: https://youtu.be/DA9IuXNV8PA
-
 ---
 
 ## ⚠️ Disclaimer
