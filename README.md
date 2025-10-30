@@ -42,9 +42,9 @@ In this demo, SettleX performs cross-chain netting between Flow Testnet and Fuji
 
 Scenario:
 
-10,000 USDT transferred from Flow → Fuji
+10,000 USDT transferred from Base -> Flow
 
-9,500 USDT transferred from Fuji → Flow
+9,500 USDT transferred from Flow -> Base
 
 Instead of bridging 19,500 USDT, SettleX bridges only 500 USDT, reducing bridging volume by 97%.
 
