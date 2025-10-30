@@ -78,11 +78,11 @@ This validates SettleX’s netting algorithm and showcases the efficiency of set
 
 ## 📖 Contract Addresses
 
-**Hub Contract:** [0x7D9f7b6dAA5407bFd4A935aae48c64aa0FE69bcb](https://sepolia.arbiscan.io/address/0x7D9f7b6dAA5407bFd4A935aae48c64aa0FE69bcb)
+**Hub Contract:** [0xdFA3822d9b54458367b42c98F7820a0d31413101](https://sepolia.arbiscan.io/address/0xdFA3822d9b54458367b42c98F7820a0d31413101)
 
-**Spoke Contract:** [0x9768C04C9bC6297bB97ebc7FdE519018A693Bc86](https://evm-testnet.flowscan.io/address/0x9768C04C9bC6297bB97ebc7FdE519018A693Bc86?tab=txs)
+**Spoke Contract:** [0x8B30b6E2C467C882C22Cb17f266D197fA11F16e1](https://evm-testnet.flowscan.io/address/0x8B30b6E2C467C882C22Cb17f266D197fA11F16e1?tab=txs)
 
-**TokenPool Contract:** [0x1922968E9A8131FEda8bD04c1dD0312A78a0356C](https://evm-testnet.flowscan.io/address/0x1922968E9A8131FEda8bD04c1dD0312A78a0356C?tab=txs)
+**TokenPool Contract:** [0x33A7bDe1A16BEb9F33E41434A4dfb2714aeAbbC6](https://evm-testnet.flowscan.io/address/0x33A7bDe1A16BEb9F33E41434A4dfb2714aeAbbC6?tab=txs)
 
 **Stablecoin Contract:** [0xb8c7e1f97C2D6C1893B1fEe7D0c42A9468761908](https://evm-testnet.flowscan.io/address/0xb8c7e1f97C2D6C1893B1fEe7D0c42A9468761908)
 
